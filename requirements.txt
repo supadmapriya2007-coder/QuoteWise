@@ -1,0 +1,9 @@
+
+streamlit
+google-genai
+PyMuPDF
+pandas
+python-dotenv
+openpyxl
+groq
+plotly
